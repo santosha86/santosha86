@@ -1,23 +1,17 @@
-### What I'm Building
+### Santosh Kumar Achanta
 
-I ship working AI products in days, not months. Five independent products in the last 4 months:
+I turn AI ideas into systems that people in heavy industry use at work, and I keep the company's data under its own control.
 
-- **[GhostCheck](https://github.com/santosha86/Ghost_Check)** — 11-agent CV-audit skill pack with deterministic aggregator
-- **[ContentOS](https://github.com/santosha86/contentos-portfolio)** — multi-tenant AI content platform on LangGraph + Claude Sonnet 4
-- **[Fleet Dispatch AI](https://github.com/santosha86/fleet-dispatch-ai-assistant)** — bilingual (English/Arabic) production assistant for dispatch operators
-- **[PRDForge](https://github.com/santosha86/PRDForge)** — PRD-to-skill-pack meta-framework with a Suitability Gate
+### AI products I have built on my own
 
-Plus an AI Interview & CV-matching platform (multi-agent, voice-enabled, automated scoring).
+- **[PRDForge](https://github.com/santosha86/PRDForge)**: checks whether an AI idea should be built at all, and whether its requirements are clear enough to start
+- **[ContentOS](https://github.com/santosha86/contentos-portfolio)**: a team of AI agents that turns a professional profile into a content plan and scored drafts
+- **[GhostCheck](https://github.com/santosha86/Ghost_Check)**: a team of AI agents that audits a CV and shows what to fix
+- **AI Interview & CV-Matching Platform**: supports hiring teams, with live speech in both directions
 
-### Day Job
+### Work
 
-16+ years of enterprise AI delivery for **SABIC, Aramco, SEC, and STC** across the Middle East — RAG, RAFT, multi-agent orchestration, MLOps, full-stack engineering on Kubernetes-native platforms.
+- AI & Data Platform Architect
+- 16+ years across telecom, oil and gas, utilities and mining
 
-### Currently
-
-- Principal AI Engineer · Saudi Electricity Company (via Nor Consult Telematics)
-- Pursuing DBA in Emerging Technologies, GenAI specialization · Golden Gate University, San Francisco
-- Building independently in the open
-
-📍 Riyadh / Jubail, Saudi Arabia
-🔗 [LinkedIn](https://www.linkedin.com/in/santosh-achanta-ds/)
+Riyadh, Saudi Arabia · [LinkedIn](https://www.linkedin.com/in/santosh-achanta-ds/)
